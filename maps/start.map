@@ -1,0 +1,83 @@
+isotope-map 1
+
+# A hall that shows every prop of this package.
+
+ambient 40 42 48
+
+# The hall, 20 by 14 metres and 5 high.
+box min -10.5 -7.5 -0.5  max 10.5 7.5 0    texture concrete
+box min -10.5 -7.5  5    max 10.5 7.5 5.5  texture concrete
+box min -10.5 -7.5  0    max -10  7.5 5    texture bricks
+box min  10   -7.5  0    max 10.5 7.5 5    texture bricks
+box min -10   -7.5  0    max 10  -7   5    texture bricks
+box min -10    7    0    max 10   7.5 5    texture bricks
+
+light at -6  2 4.2  color 255 240 220  brightness 2.5  radius 13
+light at  1  2 4.2  color 255 240 220  brightness 2.5  radius 13
+light at  7  2 4.2  color 255 240 220  brightness 2.5  radius 13
+light at -6 -4 4.2  color 225 235 255  brightness 2  radius 12
+light at  1 -4 4.2  color 225 235 255  brightness 2  radius 12
+light at  7 -4 4.2  color 225 235 255  brightness 2  radius 12
+
+spawn at -0.5 -5.8 0  facing 90
+spawn at  0.5 -5.8 0  facing 90
+
+# Storage, in the back on the left.
+model props/rack at -6.5 6.2 0
+model props/crate at -7.6 6.2 1.62  scale 0.9  turn 4
+model props/box at -6.4 6.2 1.62  turn -6
+model props/box at -5.6 6.2 1.62  turn 8
+model props/pallet at -8.6 2.9 0  turn 90
+model props/crate at -8.6 2.9 0.21  turn 92
+model props/crate at -7.3 3.3 0  turn 12
+model props/crate-open at -7.2 3.2 1.01  turn -20
+model props/box-open at -6.2 2.8 0  turn 25
+model props/drum at -4.6 3.4 0
+model props/drum at -3.9 3.7 0  turn 70
+model props/barrel at -4.2 2.7 0
+model props/canister at -5.3 2.6 0  turn 30
+model props/tank at -2.5 5.5 0  turn 5
+model props/forklift at -5.6 -0.2 0  turn -35
+
+# Machines, in the back on the right.
+model props/conveyor at 1.2 4.9 0  turn 90
+model props/compressor at 4.2 5.8 0
+model props/fan-floor at 3.9 3 0  turn -50
+model props/scaffold at 7.6 5.3 0  turn 90
+model props/ladder at 5.9 4.1 0  turn 20
+model props/duct at -1 6.45 4.3
+model props/duct at 0 6.45 4.3
+model props/duct-corner at 1.3 6.2 4.3
+model props/fan-wall at 3.5 7 3.6
+
+# On the wall on the right, and in front of it.
+model props/hose-cabinet at 10 2.6 1.3  turn -90
+model props/fire-alarm at 10 1.7 1.4  turn -90
+model props/alarm-light at 10 1.7 2.3  turn -90
+model props/electric-panel at 10 0.9 1.5  turn -90
+model props/sign-voltage at 10 0.5 1.6  turn -90
+model props/sign-flammable at 10 0.2 1.6  turn -90
+model props/sign-ears at 10 -0.1 1.6  turn -90
+model props/extinguisher at 9.7 3.3 0  turn -90
+model props/wall-light at 10 1.2 2.9  turn -90
+model props/shower at 9 -1.6 0  turn -90
+model props/vending-machine at 9.4 -3.1 0  turn -90
+model props/bin at 9.3 -4.4 0  turn -90
+model props/xray-arm at 6.8 -4.2 0  turn -90
+
+# An office corner, on the left in front.
+model props/desk at -7.5 -4.6 0  turn 180
+model props/monitor at -7.5 -4.8 0.76  turn 180
+model props/keyboard at -7.5 -4.4 0.76  turn 180
+model props/computer at -8.2 -4.7 0.76  turn 180
+model props/chair at -7.4 -3.6 0  turn -15
+model props/file-cabinet at -9.7 -2.6 0  turn 90
+model props/locker at -9.4 -1.2 0  turn 90
+model props/ceiling-lamp at -7.5 -4.4 5
+
+# In the middle.
+model props/railing at 1.5 0.8 0
+model props/railing at 2.75 0.8 0
+model props/cone at 0.4 0.9 0
+model props/cone at 3.9 0.7 0
+model props/pipe at 9.7 5.4 0  solid none

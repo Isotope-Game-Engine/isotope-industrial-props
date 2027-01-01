@@ -1,0 +1,35 @@
+# The settings of this project.
+# https://github.com/Redouane64/Isotop/blob/main/docs/projects.md explains them.
+
+format = 1
+name = "Industrial props"
+version = "1.0.0"
+author = "NVIDIA (SimReady Assets), made lighter for Isotope"
+license = "CC-BY-4.0, credits: https://github.com/Isotope-Game-Engine/isotope-industrial-props"
+
+# The oldest version of Isotope that can use it.
+engine = "0.1.0"
+
+# The map that opens first.
+start_map = "maps/start.map"
+
+# Engine modules that the game can't run without, by name.
+modules = []
+
+# Detail budgets of this project's models. Without them the engine's own apply.
+# [models.character]
+# triangles = 8000
+
+[model_types]
+"models/props/tank.glb" = "large_object"
+"models/props/forklift.glb" = "large_object"
+"models/props/conveyor.glb" = "large_object"
+"models/props/fan-floor.glb" = "large_object"
+"models/props/fan-wall.glb" = "large_object"
+"models/props/compressor.glb" = "large_object"
+"models/props/scaffold.glb" = "large_object"
+"models/props/rack.glb" = "large_object"
+"models/props/computer.glb" = "large_object"
+"models/props/vending-machine.glb" = "large_object"
+"models/props/shower.glb" = "large_object"
+"models/props/xray-arm.glb" = "large_object"

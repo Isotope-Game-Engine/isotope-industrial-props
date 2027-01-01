@@ -1,0 +1,44 @@
+# name, asset, triangles, kind, turn, origin, smallest part, materials left out
+crate crate_plywood_b01 600 small 0 floor
+crate-open storage_crate_wooden_a01 600 small 0 floor
+box box_cardboard_a01 150 small 0 floor
+box-open box_cardboard_open_a01 250 small 0 floor
+pallet pallet_a01 400 small 0 floor
+drum drum_steel_a01 1200 small 0 floor
+barrel warehouse_barrel_plastic_a01 800 small 0 floor
+canister drum_plastic_blue_a01 800 small 0 floor
+tank ibcTank_a02 4000 large 0 floor
+forklift vehicle_forklift_orange_a01 8000 large 0 floor
+conveyor conveyor_belt_a08 6000 large 0 floor 0.025 unique_decal
+duct hvac_vent_system_straight_a01 400 small 0 floor
+duct-corner hvac_vent_system_corner_a01 600 small 0 floor
+fan-floor climate_shopFan_floorAxial_a01 3000 large 0 floor
+fan-wall warehouse_VentilationFan_wallMounted_a01 3000 large -90 wall
+pipe fixture_gasPipe_oldLong_a01 1400 small 0 floor 0.001
+compressor equipment_airCompressor_a01 5000 large 0 floor 0.025 plastic__equipment_airCompressor,painted_black,painted_orange
+electric-panel warehouse_EF_electricPanel_a01 400 small -90 wall 0.025 unique_fusebox1
+fire-alarm warehouse_fireAlarm_wallSwitch_a01 400 small -90 wall
+alarm-light warehouse_fireAlarmLight_a01 700 small -90 wall
+hose-cabinet warehouse_fireHoseCabinet_wallMounted_a01 1400 small -90 wall
+extinguisher fireExtinguisher_abc_a03 1200 small 0 floor
+wall-light warehouse_wallLight_a01 200 small -90 wall
+ceiling-lamp lamp_ceiling_1m_rectangle_a01 400 small 0 ceiling
+sign-voltage signage_danger_highVoltage_a01 148 small -90 wall
+sign-flammable signage_danger_flammableMaterials_a01 148 small -90 wall
+sign-ears signage_caution_hearingProtection_a01 148 small -90 wall
+ladder ladder_step_aluminium_a06 1450 small 0 floor 0.025 unique_step_ladder
+scaffold scaffold_rolling_steel_a01 4000 large 0 floor 0.025 paper__decals
+cone construction_trafficCone_29inch_a01 1300 small 0 floor
+railing barrier_fence_metal_a02 400 small 0 floor
+rack rack_long_empty_a01 2000 large 0 floor
+desk desk_a01 900 small -90 floor
+chair chair_office_fabric_manager_a01 1500 small 0 floor
+computer computer_desktop_tower_a01 3000 large 0 floor 0.06
+monitor computer_monitor_office_a01 500 small 0 floor 0.025 unique_decal_a
+keyboard computer_keyboard_a01 900 small 0 floor
+locker storage_locker_double_bench_b01 1000 small 0 floor
+file-cabinet cabinet_file_a01 1200 small -90 floor
+vending-machine machine_vending_snacksDrinks_a01 5000 large -90 floor
+bin trashCan_wheeled_black_a01 1300 small 0 floor
+shower safety_eyewashStation_combo_shower_a01 2500 large 0 floor
+xray-arm Xray_machine_XrayArmRack_a01 6000 large 0 floor
